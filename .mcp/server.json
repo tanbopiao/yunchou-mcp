@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tanbopiao/yunchou-mcp",
-  "description": "Agent task planning MCP server: plan, split into subtasks, dependency-aware next-task and status flow. Pure stdlib, single file, zero dependencies, no shell calls.",
+  "description": "Agent task planning MCP server: plan, split, dependencies, status flow. Pure stdlib, zero deps.",
   "title": "yunchou 运筹",
   "version": "0.1.0",
   "websiteUrl": "https://github.com/tanbopiao/yunchou-mcp",
