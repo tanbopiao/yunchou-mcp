@@ -3,13 +3,13 @@
   "name": "io.github.tanbopiao/yunchou-mcp",
   "description": "Agent task planning MCP server: plan, split, dependencies, status flow. Pure stdlib, zero deps.",
   "title": "yunchou 运筹",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/tanbopiao/yunchou-mcp",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "yunchou",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       }
