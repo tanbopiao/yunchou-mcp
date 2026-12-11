@@ -1,4 +1,4 @@
-<!-- mcp-name: io.github.tanbopiao/yunchou -->
+<!-- mcp-name: io.github.tanbopiao/yunchou-mcp -->
 # 运筹 yunchou —— 智能体任务计划管理 MCP server
 
 > 铭文：**运筹帷幄之中，决胜千里之外**。出自《史记·高祖本纪》。
