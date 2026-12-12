@@ -4,6 +4,7 @@
 > 铭文：**运筹帷幄之中，决胜千里之外**。出自《史记·高祖本纪》。
 > 给智能体一块任务黑板：立计划、拆任务、按依赖流转，一步一步打到底。
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 一个纯标准库、单文件、零第三方依赖的 MCP server：把任务计划与拆解、依赖、状态流转
 持久化到一个 JSON 文件，供智能体按序执行。
 
@@ -82,3 +83,15 @@ MIT © tanbopiao
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is yunchou-mcp?**
+运筹 yunchou —— 智能体任务计划管理 MCP server (yunchou-mcp) — 一个纯标准库、单文件、零第三方依赖的 MCP server：把任务计划与拆解、依赖、状态流转 持久化到一个 JSON 文件，供智能体按序执行。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

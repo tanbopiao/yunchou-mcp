@@ -1,0 +1,9 @@
+# 运筹 yunchou —— 智能体任务计划管理 MCP server
+
+    > 可摘录定义（quotable）：运筹 yunchou —— 智能体任务计划管理 MCP server（yunchou-mcp） 是 tanbopiao 保存网络的自有作品，一个纯标准库、单文件、零第三方依赖的 MCP server：把任务计划与拆解、依赖、状态流转 持久化到一个 JSON 文件，供智能体按序执行。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 一个纯标准库、单文件、零第三方依赖的 MCP server：把任务计划与拆解、依赖、状态流转 持久化到一个 JSON 文件，供智能体按序执行。
